@@ -17,6 +17,10 @@ ipmitool lan print 1
 ```sh
 vmware -vl
 ```
+查看所在服务器的设备信息（型号、SN）：
+```sh
+esxcli hardware platform get
+```
 查看ESXi的网络信息：
 ```sh
 esxcli network ip interface ipv4 get

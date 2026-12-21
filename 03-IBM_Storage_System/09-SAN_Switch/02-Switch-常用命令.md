@@ -59,7 +59,7 @@ aliDelete|删除别名
 aliShow|查看别名信息
 zoneCreate|创建zone
 zoneAdd|zone中添加成员
-zoneMove|zone中删除成员
+zoneRemove|zone中删除成员
 zoneDelete|删除zone
 zoneShow|查看zone配置
 cgfCreate|创建zone配置文件
@@ -73,6 +73,7 @@ cfgEnable|激活配置
 cfgDisable|disable zone配置
 configUpload|备份配置
 configDownload|恢复配置
+zoneObjectReplace|替换zone成员
 
 以wwnzone为示例,配置zone使用格式如下：
 ```shell
@@ -97,6 +98,19 @@ cfgsave
 cfgenable "cfg_A"
 ```
 参考链接：[Configuring zoning](https://www.ibm.com/docs/en/powervc/2.1.1?topic=storage-configuring-zoning)
+
+替换一个zone成员命令示例：
+```shell
+zoneadd "cfg_A", "wwn_new"
+zoneremove "cfg_A", "wwn_old"
+cfgshow
+cfgsave
+```
+如果是批量修改，示例：
+```shell
+zoneobjectreplace "wwn_old" "wwn_new"
+```
+命令官方参考：[zoneObjectReplace](https://techdocs.broadcom.com/us/en/fibre-channel-networking/fabric-os/fabric-os-commands/9-2-x/Fabric-OS-Commands/zoneObjectReplace.html)
 ### 修改配置
 常用对交换机配置修改命令如下：
 

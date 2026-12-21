@@ -1,6 +1,9 @@
 # AIX-系统管理
 ## I/O设备管理
 ### 光纤卡管理
+官方相关参考链接：
+- [AIX Virtual Fibre Channel Enhancement](https://community.ibm.com/community/user/blogs/chris-gibson1/2024/01/24/aix-virtual-fiber-channel-enhancement)
+
 #### 光纤卡端口功率查看
 AIX 系统安装emfc_power工具后，可以查看FC端口收发功率等信息。使用命令示例：
 ```

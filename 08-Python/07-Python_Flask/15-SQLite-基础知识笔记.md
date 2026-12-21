@@ -27,6 +27,8 @@ sqlite> .databases
 seq  name             file                                                      
 ---  ---------------  ----------------------------------------------------------
 0    main             /tmp/nav.sqlite 
+sqlite> .tables
+links
 ```
 ### 退出
 退出sqlite提示符示例：

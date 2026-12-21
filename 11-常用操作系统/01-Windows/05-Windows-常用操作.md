@@ -133,6 +133,11 @@ D:\
 │  │  AIX_TEST.bat - 快捷方式.lnk
 ...output omitted...
 ```
+### 用户管理命令
+设置用户永不过期：
+```shell
+wmic UserAccount where Name="用户名" set PasswordExpires=false ‌
+```
 ## Microsoft Office常用操作
 ### Word
 #### 页眉横线删除

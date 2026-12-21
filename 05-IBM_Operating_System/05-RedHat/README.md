@@ -27,3 +27,4 @@ Linux教程：[https://www.runoob.com/linux/linux-tutorial.html](https://www.run
 - [RedHat-常用软件安装](https://gitbook.big1000.com/05-IBM_Operating_System/05-RedHat/20-RedHat-%E5%B8%B8%E7%94%A8%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85.html)
 - [RedHat-常见问题](https://gitbook.big1000.com/05-IBM_Operating_System/05-RedHat/21-RedHat-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98.html)
 - [RedHat-常见维护](https://gitbook.big1000.com/05-IBM_Operating_System/05-RedHat/22-RedHat-%E5%B8%B8%E8%A7%81%E7%BB%B4%E6%8A%A4.html)
+- [RedHat-RHCS](https://gitbook.big1000.com/05-IBM_Operating_System/05-RedHat/25-RedHat-RHCS.html)

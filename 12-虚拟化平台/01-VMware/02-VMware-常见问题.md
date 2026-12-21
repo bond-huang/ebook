@@ -71,4 +71,22 @@ Windows could not start the VMware Inventory Service on LocaComputer. For more i
     - 红帽6版本需要手动在vcenter上卸载光驱
     - 红帽7版本vcenter上虚拟机的光驱已经断开连接
 
+## 磁盘问题
+### 虚拟磁盘问题
+#### 磁盘爆满导致虚拟机异常
+操作系统突然收到告警SSH访问异常，检查现象：
+- Vcenter上无法远程访问虚拟机
+- 虚拟机IP无法访问
+- 虚拟机告警：没有更多空间可供虚拟磁盘“xxxx.vmdk”使用。也许可以通过释放相关卷上的磁盘空间并单击“重试”继续此会话。单击“取消”可以终止此会话。
+- 检查磁盘有精简置备的，找到所在的磁盘-->配置-->常规-->容量：置备的空间大于总容量，可用空间为0
+
+如果迁移此虚拟机，无法进行迁移，报错：
+```
+任务名称重新放置虚拟机：
+状态：当前时间无法允许该操作，应为该虚拟机有一个未解决的问题“msg.habacommon.outofspace:Thereis no more space for virtual disk 'xxx.vmdk'.You might be able to continue this session by freeing disk space on the relevant volume,and clicking Retry.Click Cancel to ...
+```
+如果磁盘上有其他虚拟机，处理建议：
+- 将其他虚拟机迁移到其他磁盘，释放空间
+- 虚拟机主页的告警消息进行回复，单击“重试”继续，虚拟机马上恢复，不需要重启
+
 ## 待补充

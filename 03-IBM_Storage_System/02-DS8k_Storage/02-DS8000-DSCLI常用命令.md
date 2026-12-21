@@ -73,6 +73,14 @@ IBM.2107-D02-04XXB/R1-P1-D3 0 800.0 array member S5 Normal
 IBM.2107-D02-04XXB/R1-P1-D4 0 800.0 array member S2 Normal
 IBM.2107-D02-04XXB/R1-P1-D5 0 800.0 spare required S3 Normal
 ```
+查看指定arraysite里面磁盘状态：
+```
+dscli> lsddm -arsite S26 IBM.2107-75ZP941
+```
+查看所有未配置状态的ddm：
+```
+dscli> lsddm -usage unconfigured IBM.2107-75ZP941
+```
 命令`lsioport`，示例如下：
 ```
 dscli> lsioport
